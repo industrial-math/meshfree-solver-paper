@@ -248,7 +248,7 @@ Pascal Jung.
 Pascal Jung.
 \newblock {HyperCloud.jl}: A comprehensive meshfree simulation framework for
   solving {N}-dimensional hyperbolic {PDEs} with high-order numerical accuracy.
-\newblock \url{https://github.com/industrial-mathematics-group/HyperCloud.jl},
+\newblock \url{https://github.com/industrial-math/HyperCloud.jl},
   2026{\natexlab{b}}.
 \newblock Version 0.5.1.
 
@@ -257,7 +257,7 @@ Pascal Jung.
 \newblock {HyperCloudCore.jl}: High-performance, physics-agnostic meshless
   solver backend for hyperbolic {PDEs}.
 \newblock
-  \url{https://github.com/industrial-mathematics-group/HyperCloudCore.jl},
+  \url{https://github.com/industrial-math/HyperCloudCore.jl},
   2026{\natexlab{c}}.
 \newblock Version 0.7.8.
 
@@ -266,14 +266,14 @@ Pascal Jung.
 \newblock meshfree-simulations: run configurations and driver scripts for the
   meshfree {MUSCL} experiments.
 \newblock
-  \url{https://github.com/industrial-mathematics-group/meshfree-simulations},
+  \url{https://github.com/industrial-math/meshfree-simulations},
   2026{\natexlab{d}}.
 
 \bibitem[Jung(2026{\natexlab{e}})]{jung_pdestudio}
 Pascal Jung.
 \newblock {PDEStudio.jl}: Interactive visualization and exploration for {PDE}
   simulations.
-\newblock \url{https://github.com/industrial-mathematics-group/PDEStudio.jl},
+\newblock \url{https://github.com/industrial-math/PDEStudio.jl},
   2026{\natexlab{e}}.
 \newblock Version 0.4.5.
 

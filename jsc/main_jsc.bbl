@@ -196,7 +196,7 @@ Jensen, P.S.: Finite difference techniques for variable grids.
 
 \bibitem{jung_supplementary}
 Jung, P.:
-  \url{https://github.com/industrial-mathematics-group/meshfree-solver-paper}
+  \url{https://github.com/industrial-math/meshfree-solver-paper}
   (2026).
 \newblock \doi{10.5281/zenodo.24083834}.
 \newblock Supplementary material
@@ -205,7 +205,7 @@ Jung, P.:
 Jung, P.: {HyperCloudCore.jl}: High-performance, physics-agnostic meshless
   solver backend for hyperbolic {PDEs}.
 \newblock
-  \url{https://github.com/industrial-mathematics-group/HyperCloudCore.jl}
+  \url{https://github.com/industrial-math/HyperCloudCore.jl}
   (2026).
 \newblock \doi{10.5281/zenodo.23737384}.
 \newblock Version 0.7.8
@@ -213,7 +213,7 @@ Jung, P.: {HyperCloudCore.jl}: High-performance, physics-agnostic meshless
 \bibitem{jung_hypercloud}
 Jung, P.: {HyperCloud.jl}: A comprehensive meshfree simulation framework for
   solving {N}-dimensional hyperbolic {PDEs} with high-order numerical accuracy.
-\newblock \url{https://github.com/industrial-mathematics-group/HyperCloud.jl}
+\newblock \url{https://github.com/industrial-math/HyperCloud.jl}
   (2026).
 \newblock \doi{10.5281/zenodo.23685993}.
 \newblock Version 0.5.1
@@ -228,14 +228,14 @@ Jung, P.: Meshfree {MUSCL} schemes with a~posteriori order detection:
 Jung, P.: meshfree-simulations: run configurations and driver scripts for the
   meshfree {MUSCL} experiments.
 \newblock
-  \url{https://github.com/industrial-mathematics-group/meshfree-simulations}
+  \url{https://github.com/industrial-math/meshfree-simulations}
   (2026).
 \newblock \doi{10.5281/zenodo.24084765}
 
 \bibitem{jung_pdestudio}
 Jung, P.: {PDEStudio.jl}: Interactive visualization and exploration for {PDE}
   simulations.
-\newblock \url{https://github.com/industrial-mathematics-group/PDEStudio.jl}
+\newblock \url{https://github.com/industrial-math/PDEStudio.jl}
   (2026).
 \newblock \doi{10.5281/zenodo.23770548}.
 \newblock Version 0.4.5

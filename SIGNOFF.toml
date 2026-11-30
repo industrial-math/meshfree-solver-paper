@@ -1,5 +1,5 @@
 # AI declarations of the files in this repository (aisignoff, SIGNOFF.toml version 4).
-# Levels: https://industrial-mathematics-group.github.io/aisignoff/levels/
+# Levels: https://www.industrial-mathematics.org/aisignoff/levels/
 # Converted from AIDECL.toml version 3 (aidecl) with aisignoff 1.0.0rc1 migrate and convert-to-version-4.py;
 # the reported levels are unchanged. On the scale of version 4, a self-check by the generating session
 # (A1 of version 3) is A0, and a review by a new session (A2 of version 3) is A1.
@@ -69,7 +69,7 @@ AI-Review = "A0"
 Reviewed-by = ["blhackslash <dev@blackslash.win>"]
 
 # CI workflows: the organisation's templates PR-signoff, File-signoff and Signoff-Badges
-# (workflow-templates/ in industrial-mathematics-group/.github), copied unchanged apart from the branch name.
+# (workflow-templates/ in industrial-math/.github), copied unchanged apart from the branch name.
 [[annotations]]
 path = ".github/**"
 AI-Generation = "G0"
