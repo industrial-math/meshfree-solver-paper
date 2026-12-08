@@ -1,8 +1,8 @@
 # Supplementary material: meshfree MUSCL schemes with a posteriori order detection
 **Dynamic:** 
-[![AI generation](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-math/meshfree-solver-paper/badges/ai-generation.json)](https://github.com/industrial-math/.github/blob/main/.github/CONTRIBUTING.md#g-generation)
-[![Human review](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-math/meshfree-solver-paper/badges/ai-human-review.json)](https://github.com/industrial-math/.github/blob/main/.github/CONTRIBUTING.md#h-human-review)
-[![AI review](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-math/meshfree-solver-paper/badges/ai-review.json)](https://github.com/industrial-math/.github/blob/main/.github/CONTRIBUTING.md#a-ai-review)
+[![AI generation](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-math/meshfree-solver-paper/badges/ai-generation.json)](https://www.industrial-mathematics.org/aisignoff/levels/#generation-g0-to-g3)
+[![Human review](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-math/meshfree-solver-paper/badges/ai-human-review.json)](https://www.industrial-mathematics.org/aisignoff/levels/#human-review-h0-to-h3)
+[![AI review](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-math/meshfree-solver-paper/badges/ai-review.json)](https://www.industrial-mathematics.org/aisignoff/levels/#ai-review-a0-to-a3)
 
 **Static:**
 [![AI generation](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-math/meshfree-solver-paper/badges/aisignoff-generation.json)](https://github.com/industrial-math/meshfree-solver-paper/blob/main/SIGNOFF.toml)
