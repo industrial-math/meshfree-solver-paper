@@ -126,7 +126,7 @@ Reviewed-by = ["blhackslash <dev@blackslash.win>"]
 # PR #1 (merge 798cb5a; the work is 824d923): fixes from the review of 3 Nov 2026, made by a
 # Claude Opus 5.5 session in the Fable material. Its description declared nothing.
 [[commits]]
-commit = "798cb5a"
+commit = "798cb5a2e340b72d9755e8e2485e225440fd35e8"
 AI-Generation = "G3"
 Human-Review = "H0"
 Assisted-by = "Claude Opus 5.5 (Anthropic)"
@@ -135,7 +135,7 @@ Reviewed-by = "blhackslash <dev@blackslash.win>"
 # PR #9 (merge 885c822): fixes for the findings of the a6edcc9 reviews (paper, addendum, code, Lean
 # docs), Claude Opus 5.5. Its description declared nothing. The re-reviews at 627fab6 are attestations below.
 [[commits]]
-commit = "885c822"
+commit = "885c82252a4855e1e7e64f5b0cfee786d74ba74f"
 AI-Generation = "G3"
 Human-Review = "H0"
 Assisted-by = "Claude Opus 5.5 (Anthropic)"
@@ -145,63 +145,63 @@ Reviewed-by = "blhackslash <dev@blackslash.win>"
 # change checked its own work"), which is A0 today. The other levels and names are the ones they ticked
 # (aisignoff wants the whole declaration here, since their template is read as an error otherwise).
 [[commits]]
-commit = "1a79a59"   # PR #11, strict 1.5x safeguard and fixes from the re-reviews of 627fab6
+commit = "1a79a59d6aff5c2ea7bbc89bc8193dff88d64ba9"   # PR #11, strict 1.5x safeguard and fixes from the re-reviews of 627fab6
 AI-Generation = "G2"
 Human-Review = "H1"
 Assisted-by = "Claude Opus (Anthropic)"
 Reviewed-by = "blhackslash <dev@blackslash.win>"
 
 [[commits]]
-commit = "253da51"   # PR #14, format the paper for JSC
+commit = "253da517dad840903f65edc68a60fc50fc0d0753"   # PR #14, format the paper for JSC
 AI-Generation = "G2"
 Human-Review = "H1"
 Assisted-by = "Claude Opus (Anthropic)"
 Reviewed-by = "blhackslash <dev@blackslash.win>"
 
 [[commits]]
-commit = "f6aad05"   # PR #15, move the JSC version to jsc/
+commit = "f6aad05f24e19556363222fea06fdf0418b42e0e"   # PR #15, move the JSC version to jsc/
 AI-Generation = "G2"
 Human-Review = "H0"
 Assisted-by = "Claude Opus (Anthropic)"
 Reviewed-by = "blhackslash <dev@blackslash.win>"
 
 [[commits]]
-commit = "43b3533"   # PR #16
+commit = "43b353344ea2676abd3b65fef87a53b2d00d74f7"   # PR #16
 AI-Generation = "G2"
 Human-Review = "H1"
 Assisted-by = "Claude Opus (Anthropic)"
 Reviewed-by = "blhackslash <dev@blackslash.win>"
 
 [[commits]]
-commit = "1c3fd29"   # PR #17
+commit = "1c3fd2928df3f05f72921cfbd1bc535c573fa3d7"   # PR #17
 AI-Generation = "G2"
 Human-Review = "H1"
 Assisted-by = "Claude Opus (Anthropic)"
 Reviewed-by = "blhackslash <dev@blackslash.win>"
 
 [[commits]]
-commit = "69826f2"   # PR #18
+commit = "69826f268e023c24f9bc1bbbba9dd4b5f268a246"   # PR #18
 AI-Generation = "G2"
 Human-Review = "H1"
 Assisted-by = "Claude Opus (Anthropic)"
 Reviewed-by = "blhackslash <dev@blackslash.win>"
 
 [[commits]]
-commit = "805150e"   # PR #19
+commit = "805150e24bd73942134aa0fa7c32c9371b2c9296"   # PR #19
 AI-Generation = "G2"
 Human-Review = "H1"
 Assisted-by = "Claude Opus (Anthropic)"
 Reviewed-by = "blhackslash <dev@blackslash.win>"
 
 [[commits]]
-commit = "f3d728d"   # PR #20
+commit = "f3d728d796e142a612be62f6e728f4c780950480"   # PR #20
 AI-Generation = "G2"
 Human-Review = "H1"
 Assisted-by = "Claude Fable (Anthropic)"
 Reviewed-by = "blhackslash <dev@blackslash.win>"
 
 [[commits]]
-commit = "f81b50a"   # PR #21
+commit = "f81b50a500d2200acebfc47416f8e17887e00047"   # PR #21
 AI-Generation = "G2"
 Human-Review = "H1"
 Assisted-by = "Claude Opus (Anthropic)"
@@ -210,7 +210,7 @@ Reviewed-by = "blhackslash <dev@blackslash.win>"
 # PR #22 (merge c88b179), aisignoff 1.0.0rc8 setup: its description left Human review unticked.
 # Pascal declared H1 for it on 17 Nov 2026 (through PR #23).
 [[commits]]
-commit = "c88b179"   # PR #22
+commit = "c88b179f8bd3022ac4868281691dec808d011222"   # PR #22
 AI-Generation = "G3"
 Human-Review = "H1"
 Assisted-by = "Claude Opus (Anthropic)"
